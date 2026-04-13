@@ -1,0 +1,59 @@
+.page-header {
+  padding: 10rem 5% 5rem;
+  background-color: var(--bg-accent);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.page-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-style: italic;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Base style for internal page service lists */
+.internal-page-container {
+  padding: var(--section-padding);
+}
+
+.service-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.service-list-item {
+  background: var(--bg-secondary);
+  padding: 2.5rem;
+  border: 1px solid var(--border-light);
+  border-radius: 0;
+  transition: all 0.3s ease;
+}
+
+.service-list-item:hover {
+  border-color: var(--accent-light);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+.service-list-item h3 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.service-list-item p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}

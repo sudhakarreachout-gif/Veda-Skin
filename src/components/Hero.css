@@ -1,0 +1,156 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-primary);
+  padding: 6rem 5% 0;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 100%;
+  background: var(--bg-accent);
+  z-index: 0;
+  border-bottom-left-radius: 40%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  padding: 2rem 0;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-body);
+  color: var(--accent-color);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-weight: 500;
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+  display: inline-block;
+  border-bottom: 1px solid var(--accent-light);
+  padding-bottom: 0.5rem;
+}
+
+.hero-title {
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  line-height: 1.1;
+  margin-bottom: 2rem;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+}
+
+.hero-title span {
+  display: block;
+  font-style: italic;
+  color: var(--accent-color);
+  font-size: 1.1em;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+  margin-bottom: 3rem;
+  max-width: 500px;
+  font-weight: 300;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.hero-image-wrapper {
+  position: absolute;
+  right: 5%;
+  bottom: 0;
+  width: 40%;
+  height: 85vh;
+  z-index: 1;
+  border-top-left-radius: 200px;
+  border-top-right-radius: 200px;
+  overflow: hidden;
+  box-shadow: -20px 20px 60px rgba(0,0,0,0.05);
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.hero-stats {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  padding: 2rem 5%;
+  z-index: 3;
+  box-shadow: 0 -10px 40px rgba(0,0,0,0.02);
+  border-top: 1px solid var(--border-light);
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-num {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  display: block;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+
+@media (max-width: 1024px) {
+  .hero-bg {
+    width: 100%;
+    height: 60%;
+    bottom: 0;
+    top: auto;
+    border-radius: 0;
+  }
+  
+  .hero {
+    flex-direction: column;
+    padding-top: 8rem;
+    padding-bottom: 15rem; /* space for stats */
+  }
+  
+  .hero-image-wrapper {
+    position: relative;
+    right: auto;
+    top: auto;
+    transform: none;
+    width: 100%;
+    height: 50vh;
+    margin-top: 3rem;
+  }
+  
+  .hero-stats {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+}
